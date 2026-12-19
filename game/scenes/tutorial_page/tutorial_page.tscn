@@ -70,7 +70,6 @@ size_flags_vertical = 1
 theme_override_fonts/font = ExtResource("2_rpfrn")
 text = "Keyboard (Gamepad)"
 horizontal_alignment = 1
-autowrap_mode = 2
 
 [node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=166389031]
 layout_mode = 2
@@ -90,7 +89,6 @@ WASD / Arrows
 Jump:
 Space (A)"
 horizontal_alignment = 1
-autowrap_mode = 2
 
 [node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1524755299]
 layout_mode = 2
@@ -109,7 +107,6 @@ P (Start Button)
 Quit:
 Esc (Back Button)"
 horizontal_alignment = 1
-autowrap_mode = 2
 
 [node name="Space2" type="Control" parent="MarginContainer/VBoxContainer" unique_id=155388209]
 layout_mode = 2
