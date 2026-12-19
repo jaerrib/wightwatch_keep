@@ -56,6 +56,14 @@
 
 
   <releases>
+        <release version="1.6.1" date="2026-12-19">
+        <description>
+        <p>Changes</p>
+          <ul>
+            <li>Fixed the issue with flask wraiths not throwing projectiles</li>
+          </ul>
+        </description>
+      </release>
       <release version="1.6.0.1" date="2026-11-02">
         <description>
         <p>Changes</p>
