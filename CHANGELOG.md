@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.6.1
+
+### Changes
+
+- Fixed editor UI error on tutorial screen due to autowrap setting
+
+### Fixes
+
+- Fixed flask wraiths not throwing projectiles due to missing player ref / super call
+
 ## 1.6.0.1
 
 ### Changes
