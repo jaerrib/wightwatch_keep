@@ -18,6 +18,7 @@ var _waiting: bool = false
 
 
 func _ready() -> void:
+	super._ready()
 	SignalManager.on_exit_reached.connect(on_exit_reached)
 
 
